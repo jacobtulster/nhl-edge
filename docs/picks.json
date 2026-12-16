@@ -1,36 +1,36 @@
 {
-  "updatedAt": "2026-12-16T01:46:38.797830+00:00",
+  "updatedAt": "2026-12-16T12:59:45.630537+00:00",
   "minEv": 0.0,
   "primaryMarket": "spread",
   "summary": {
     "picks": 94,
-    "graded": 92,
-    "w": 58,
+    "graded": 94,
+    "w": 60,
     "l": 34,
     "p": 0,
-    "win_pct": 0.6304,
-    "profit_u": -0.13,
-    "roi": -0.0014
+    "win_pct": 0.6383,
+    "profit_u": 0.71,
+    "roi": 0.0076
   },
   "summary_ats": {
     "picks": 94,
-    "graded": 92,
-    "w": 58,
+    "graded": 94,
+    "w": 60,
     "l": 34,
     "p": 0,
-    "win_pct": 0.6304,
-    "profit_u": -0.13,
-    "roi": -0.0014
+    "win_pct": 0.6383,
+    "profit_u": 0.71,
+    "roi": 0.0076
   },
   "summary_ml": {
     "picks": 85,
-    "graded": 83,
+    "graded": 85,
     "w": 24,
-    "l": 59,
+    "l": 61,
     "p": 0,
-    "win_pct": 0.2892,
-    "profit_u": -26.35,
-    "roi": -0.3175
+    "win_pct": 0.2824,
+    "profit_u": -28.35,
+    "roi": -0.3335
   },
   "equity": [
     {
@@ -1228,6 +1228,32 @@
       "cum": -0.13,
       "pos": 0,
       "neg": -0.13
+    },
+    {
+      "n": 93,
+      "when": "2026-12-16T12:59:45.627925+00:00",
+      "matchup": "NYI @ UTA",
+      "side": "away",
+      "team": "NYI",
+      "market": "spread",
+      "result": "W",
+      "profit": 0.41,
+      "cum": 0.28,
+      "pos": 0.28,
+      "neg": 0
+    },
+    {
+      "n": 94,
+      "when": "2026-12-16T12:59:45.627963+00:00",
+      "matchup": "WSH @ DAL",
+      "side": "away",
+      "team": "WSH",
+      "market": "spread",
+      "result": "W",
+      "profit": 0.43,
+      "cum": 0.71,
+      "pos": 0.71,
+      "neg": 0
     }
   ],
   "equity_ats": [
@@ -2426,6 +2452,32 @@
       "cum": -0.13,
       "pos": 0,
       "neg": -0.13
+    },
+    {
+      "n": 93,
+      "when": "2026-12-16T12:59:45.627925+00:00",
+      "matchup": "NYI @ UTA",
+      "side": "away",
+      "team": "NYI",
+      "market": "spread",
+      "result": "W",
+      "profit": 0.41,
+      "cum": 0.28,
+      "pos": 0.28,
+      "neg": 0
+    },
+    {
+      "n": 94,
+      "when": "2026-12-16T12:59:45.627963+00:00",
+      "matchup": "WSH @ DAL",
+      "side": "away",
+      "team": "WSH",
+      "market": "spread",
+      "result": "W",
+      "profit": 0.43,
+      "cum": 0.71,
+      "pos": 0.71,
+      "neg": 0
     }
   ],
   "equity_ml": [
@@ -3507,6 +3559,32 @@
       "cum": -26.35,
       "pos": 0,
       "neg": -26.35
+    },
+    {
+      "n": 84,
+      "when": "2026-12-16T12:59:45.627871+00:00",
+      "matchup": "NYI @ UTA",
+      "side": "home",
+      "team": "UTA",
+      "market": "ml",
+      "result": "L",
+      "profit": -1.0,
+      "cum": -27.35,
+      "pos": 0,
+      "neg": -27.35
+    },
+    {
+      "n": 85,
+      "when": "2026-12-16T12:59:45.627945+00:00",
+      "matchup": "WSH @ DAL",
+      "side": "home",
+      "team": "DAL",
+      "market": "ml",
+      "result": "L",
+      "profit": -1.0,
+      "cum": -28.35,
+      "pos": 0,
+      "neg": -28.35
     }
   ],
   "picks": [
@@ -3536,12 +3614,12 @@
       "model_prob": 0.6004,
       "ev": 0.1469,
       "bucket": "pos_ev",
-      "result": null,
-      "profit": null,
-      "gradedAt": null,
-      "gradeSource": null,
-      "awayScore": null,
-      "homeScore": null
+      "result": "L",
+      "profit": -1.0,
+      "gradedAt": "2026-12-16T12:59:45.627871+00:00",
+      "gradeSource": "balldontlie",
+      "awayScore": 3.0,
+      "homeScore": 2.0
     },
     {
       "pickKey": "2026020545|away|spread",
@@ -3569,12 +3647,12 @@
       "model_prob": 0.7953,
       "ev": 0.1214,
       "bucket": "pos_ev",
-      "result": null,
-      "profit": null,
-      "gradedAt": null,
-      "gradeSource": null,
-      "awayScore": null,
-      "homeScore": null
+      "result": "W",
+      "profit": 0.41,
+      "gradedAt": "2026-12-16T12:59:45.627925+00:00",
+      "gradeSource": "balldontlie",
+      "awayScore": 3.0,
+      "homeScore": 2.0
     },
     {
       "pickKey": "2026020546|home|ml",
@@ -3602,12 +3680,12 @@
       "model_prob": 0.5746,
       "ev": 0.0342,
       "bucket": "pos_ev",
-      "result": null,
-      "profit": null,
-      "gradedAt": null,
-      "gradeSource": null,
-      "awayScore": null,
-      "homeScore": null
+      "result": "L",
+      "profit": -1.0,
+      "gradedAt": "2026-12-16T12:59:45.627945+00:00",
+      "gradeSource": "balldontlie",
+      "awayScore": 3.0,
+      "homeScore": 1.0
     },
     {
       "pickKey": "2026020546|away|spread",
@@ -3635,12 +3713,12 @@
       "model_prob": 0.8122,
       "ev": 0.1614,
       "bucket": "pos_ev",
-      "result": null,
-      "profit": null,
-      "gradedAt": null,
-      "gradeSource": null,
-      "awayScore": null,
-      "homeScore": null
+      "result": "W",
+      "profit": 0.43,
+      "gradedAt": "2026-12-16T12:59:45.627963+00:00",
+      "gradeSource": "balldontlie",
+      "awayScore": 3.0,
+      "homeScore": 1.0
     },
     {
       "pickKey": "2026020528|away|ml",
