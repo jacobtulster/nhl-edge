@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T13:43:32.486353+00:00",
+  "updatedAt": "2026-12-19T17:59:12.473847+00:00",
   "minEv": 0.0,
   "primaryMarket": "spread",
   "summary": {
@@ -23,7 +23,7 @@
     "roi": 0.0369
   },
   "summary_ml": {
-    "picks": 113,
+    "picks": 114,
     "graded": 105,
     "w": 33,
     "l": 72,
@@ -4394,6 +4394,39 @@
     }
   ],
   "picks": [
+    {
+      "pickKey": "2026020573|away|ml",
+      "matchupId": "2026-12-19|MTL|at|MIN|away|ml",
+      "loggedAt": "2026-12-19T17:59:11.069574+00:00",
+      "sport": "NHL",
+      "league": "NHL",
+      "date": "2026-12-19",
+      "game_id": 2026020573,
+      "away": "MTL",
+      "home": "MIN",
+      "away_abbreviation": "MTL",
+      "home_abbreviation": "MIN",
+      "takeSide": "away",
+      "takeTeam": "MTL",
+      "side": "away",
+      "team": "MTL",
+      "market": "ml",
+      "point": null,
+      "line": 146,
+      "decimal": 2.46,
+      "price": 146,
+      "lineSource": "odds-api",
+      "lineBook": "BetUS",
+      "model_prob": 0.4111,
+      "ev": 0.0113,
+      "bucket": "pos_ev",
+      "result": null,
+      "profit": null,
+      "gradedAt": null,
+      "gradeSource": null,
+      "awayScore": null,
+      "homeScore": null
+    },
     {
       "pickKey": "2026020569|home|ml",
       "matchupId": "2026-12-19|UTA|at|EDM|home|ml",
