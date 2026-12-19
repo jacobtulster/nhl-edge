@@ -1,36 +1,36 @@
 {
-  "updatedAt": "2026-12-19T20:56:49.231125+00:00",
+  "updatedAt": "2026-12-19T23:41:43.578999+00:00",
   "minEv": 0.0,
   "primaryMarket": "spread",
   "summary": {
     "picks": 124,
-    "graded": 117,
-    "w": 75,
+    "graded": 118,
+    "w": 76,
     "l": 42,
     "p": 0,
-    "win_pct": 0.641,
-    "profit_u": 2.24,
-    "roi": 0.0191
+    "win_pct": 0.6441,
+    "profit_u": 2.66,
+    "roi": 0.0225
   },
   "summary_ats": {
     "picks": 124,
-    "graded": 117,
-    "w": 75,
+    "graded": 118,
+    "w": 76,
     "l": 42,
     "p": 0,
-    "win_pct": 0.641,
-    "profit_u": 2.24,
-    "roi": 0.0191
+    "win_pct": 0.6441,
+    "profit_u": 2.66,
+    "roi": 0.0225
   },
   "summary_ml": {
     "picks": 114,
-    "graded": 107,
-    "w": 33,
+    "graded": 108,
+    "w": 34,
     "l": 74,
     "p": 0,
-    "win_pct": 0.3084,
-    "profit_u": -28.24,
-    "roi": -0.2639
+    "win_pct": 0.3148,
+    "profit_u": -27.37,
+    "roi": -0.2534
   },
   "equity": [
     {
@@ -1552,6 +1552,19 @@
       "profit": -1.0,
       "cum": 2.24,
       "pos": 2.24,
+      "neg": 0
+    },
+    {
+      "n": 118,
+      "when": "2026-12-19T23:41:42.612460+00:00",
+      "matchup": "UTA @ EDM",
+      "side": "away",
+      "team": "UTA",
+      "market": "spread",
+      "result": "W",
+      "profit": 0.42,
+      "cum": 2.66,
+      "pos": 2.66,
       "neg": 0
     }
   ],
@@ -3076,6 +3089,19 @@
       "cum": 2.24,
       "pos": 2.24,
       "neg": 0
+    },
+    {
+      "n": 118,
+      "when": "2026-12-19T23:41:42.612460+00:00",
+      "matchup": "UTA @ EDM",
+      "side": "away",
+      "team": "UTA",
+      "market": "spread",
+      "result": "W",
+      "profit": 0.42,
+      "cum": 2.66,
+      "pos": 2.66,
+      "neg": 0
     }
   ],
   "equity_ml": [
@@ -4469,6 +4495,19 @@
       "cum": -28.24,
       "pos": 0,
       "neg": -28.24
+    },
+    {
+      "n": 108,
+      "when": "2026-12-19T23:41:42.612411+00:00",
+      "matchup": "UTA @ EDM",
+      "side": "home",
+      "team": "EDM",
+      "market": "ml",
+      "result": "W",
+      "profit": 0.87,
+      "cum": -27.37,
+      "pos": 0,
+      "neg": -27.37
     }
   ],
   "picks": [
@@ -4531,12 +4570,12 @@
       "model_prob": 0.5743,
       "ev": 0.074,
       "bucket": "pos_ev",
-      "result": null,
-      "profit": null,
-      "gradedAt": null,
-      "gradeSource": null,
-      "awayScore": null,
-      "homeScore": null
+      "result": "W",
+      "profit": 0.87,
+      "gradedAt": "2026-12-19T23:41:42.612411+00:00",
+      "gradeSource": "balldontlie",
+      "awayScore": 2.0,
+      "homeScore": 3.0
     },
     {
       "pickKey": "2026020569|away|spread",
@@ -4564,12 +4603,12 @@
       "model_prob": 0.8123,
       "ev": 0.1535,
       "bucket": "pos_ev",
-      "result": null,
-      "profit": null,
-      "gradedAt": null,
-      "gradeSource": null,
-      "awayScore": null,
-      "homeScore": null
+      "result": "W",
+      "profit": 0.42,
+      "gradedAt": "2026-12-19T23:41:42.612460+00:00",
+      "gradeSource": "balldontlie",
+      "awayScore": 2.0,
+      "homeScore": 3.0
     },
     {
       "pickKey": "2026020570|away|ml",
