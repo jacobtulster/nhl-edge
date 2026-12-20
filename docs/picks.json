@@ -1,36 +1,36 @@
 {
-  "updatedAt": "2026-12-20T19:04:57.880506+00:00",
+  "updatedAt": "2026-12-20T22:58:18.963573+00:00",
   "minEv": 0.0,
   "primaryMarket": "spread",
   "summary": {
     "picks": 132,
-    "graded": 124,
+    "graded": 125,
     "w": 81,
-    "l": 43,
+    "l": 44,
     "p": 0,
-    "win_pct": 0.6532,
-    "profit_u": 4.28,
-    "roi": 0.0345
+    "win_pct": 0.648,
+    "profit_u": 3.28,
+    "roi": 0.0262
   },
   "summary_ats": {
     "picks": 132,
-    "graded": 124,
+    "graded": 125,
     "w": 81,
-    "l": 43,
+    "l": 44,
     "p": 0,
-    "win_pct": 0.6532,
-    "profit_u": 4.28,
-    "roi": 0.0345
+    "win_pct": 0.648,
+    "profit_u": 3.28,
+    "roi": 0.0262
   },
   "summary_ml": {
-    "picks": 121,
-    "graded": 114,
+    "picks": 122,
+    "graded": 115,
     "w": 40,
-    "l": 74,
+    "l": 75,
     "p": 0,
-    "win_pct": 0.3509,
-    "profit_u": -20.84,
-    "roi": -0.1828
+    "win_pct": 0.3478,
+    "profit_u": -21.84,
+    "roi": -0.1899
   },
   "equity": [
     {
@@ -1643,6 +1643,19 @@
       "profit": 0.62,
       "cum": 4.28,
       "pos": 4.28,
+      "neg": 0
+    },
+    {
+      "n": 125,
+      "when": "2026-12-20T22:58:17.526018+00:00",
+      "matchup": "PHI @ BOS",
+      "side": "home",
+      "team": "BOS",
+      "market": "spread",
+      "result": "L",
+      "profit": -1.0,
+      "cum": 3.28,
+      "pos": 3.28,
       "neg": 0
     }
   ],
@@ -3258,6 +3271,19 @@
       "cum": 4.28,
       "pos": 4.28,
       "neg": 0
+    },
+    {
+      "n": 125,
+      "when": "2026-12-20T22:58:17.526018+00:00",
+      "matchup": "PHI @ BOS",
+      "side": "home",
+      "team": "BOS",
+      "market": "spread",
+      "result": "L",
+      "profit": -1.0,
+      "cum": 3.28,
+      "pos": 3.28,
+      "neg": 0
     }
   ],
   "equity_ml": [
@@ -4742,9 +4768,55 @@
       "cum": -20.84,
       "pos": 0,
       "neg": -20.84
+    },
+    {
+      "n": 115,
+      "when": "2026-12-20T22:58:17.525969+00:00",
+      "matchup": "PHI @ BOS",
+      "side": "home",
+      "team": "BOS",
+      "market": "ml",
+      "result": "L",
+      "profit": -1.0,
+      "cum": -21.84,
+      "pos": 0,
+      "neg": -21.84
     }
   ],
   "picks": [
+    {
+      "pickKey": "2026020582|home|ml",
+      "matchupId": "2026-12-20|NYR|at|NYI|home|ml",
+      "loggedAt": "2026-12-20T22:58:16.786617+00:00",
+      "sport": "NHL",
+      "league": "NHL",
+      "date": "2026-12-20",
+      "game_id": 2026020582,
+      "away": "NYR",
+      "home": "NYI",
+      "away_abbreviation": "NYR",
+      "home_abbreviation": "NYI",
+      "takeSide": "home",
+      "takeTeam": "NYI",
+      "side": "home",
+      "team": "NYI",
+      "market": "ml",
+      "point": null,
+      "line": -108,
+      "decimal": 1.93,
+      "price": -108,
+      "lineSource": "odds-api",
+      "lineBook": "BetOnline.ag",
+      "model_prob": 0.5243,
+      "ev": 0.012,
+      "bucket": "pos_ev",
+      "result": null,
+      "profit": null,
+      "gradedAt": null,
+      "gradeSource": null,
+      "awayScore": null,
+      "homeScore": null
+    },
     {
       "pickKey": "2026020583|home|ml",
       "matchupId": "2026-12-20|ANA|at|EDM|home|ml",
@@ -5068,12 +5140,12 @@
       "model_prob": 0.5398,
       "ev": 0.0472,
       "bucket": "pos_ev",
-      "result": null,
-      "profit": null,
-      "gradedAt": null,
-      "gradeSource": null,
-      "awayScore": null,
-      "homeScore": null
+      "result": "L",
+      "profit": -1.0,
+      "gradedAt": "2026-12-20T22:58:17.525969+00:00",
+      "gradeSource": "balldontlie",
+      "awayScore": 4.0,
+      "homeScore": 1.0
     },
     {
       "pickKey": "2026020576|home|spread",
@@ -5101,12 +5173,12 @@
       "model_prob": 0.8726,
       "ev": 0.2042,
       "bucket": "pos_ev",
-      "result": null,
-      "profit": null,
-      "gradedAt": null,
-      "gradeSource": null,
-      "awayScore": null,
-      "homeScore": null
+      "result": "L",
+      "profit": -1.0,
+      "gradedAt": "2026-12-20T22:58:17.526018+00:00",
+      "gradeSource": "balldontlie",
+      "awayScore": 4.0,
+      "homeScore": 1.0
     },
     {
       "pickKey": "2026020580|home|ml",
