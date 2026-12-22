@@ -1,26 +1,26 @@
 {
-  "updatedAt": "2026-12-21T18:25:33.598355+00:00",
+  "updatedAt": "2026-12-22T01:06:29.284569+00:00",
   "minEv": 0.0,
   "primaryMarket": "spread",
   "summary": {
     "picks": 137,
-    "graded": 132,
+    "graded": 133,
     "w": 86,
-    "l": 46,
+    "l": 47,
     "p": 0,
-    "win_pct": 0.6515,
-    "profit_u": 4.31,
-    "roi": 0.0327
+    "win_pct": 0.6466,
+    "profit_u": 3.31,
+    "roi": 0.0249
   },
   "summary_ats": {
     "picks": 137,
-    "graded": 132,
+    "graded": 133,
     "w": 86,
-    "l": 46,
+    "l": 47,
     "p": 0,
-    "win_pct": 0.6515,
-    "profit_u": 4.31,
-    "roi": 0.0327
+    "win_pct": 0.6466,
+    "profit_u": 3.31,
+    "roi": 0.0249
   },
   "summary_ml": {
     "picks": 126,
@@ -1748,6 +1748,19 @@
       "cum": 4.31,
       "pos": 4.31,
       "neg": 0
+    },
+    {
+      "n": 133,
+      "when": "2026-12-22T01:06:28.084635+00:00",
+      "matchup": "WSH @ TOR",
+      "side": "home",
+      "team": "TOR",
+      "market": "spread",
+      "result": "L",
+      "profit": -1.0,
+      "cum": 3.31,
+      "pos": 3.31,
+      "neg": 0
     }
   ],
   "equity_ats": [
@@ -3465,6 +3478,19 @@
       "profit": 1.14,
       "cum": 4.31,
       "pos": 4.31,
+      "neg": 0
+    },
+    {
+      "n": 133,
+      "when": "2026-12-22T01:06:28.084635+00:00",
+      "matchup": "WSH @ TOR",
+      "side": "home",
+      "team": "TOR",
+      "market": "spread",
+      "result": "L",
+      "profit": -1.0,
+      "cum": 3.31,
+      "pos": 3.31,
       "neg": 0
     }
   ],
@@ -5215,12 +5241,12 @@
       "model_prob": 0.8051,
       "ev": 0.2398,
       "bucket": "pos_ev",
-      "result": null,
-      "profit": null,
-      "gradedAt": null,
-      "gradeSource": null,
-      "awayScore": null,
-      "homeScore": null
+      "result": "L",
+      "profit": -1.0,
+      "gradedAt": "2026-12-22T01:06:28.084635+00:00",
+      "gradeSource": "balldontlie",
+      "awayScore": 3.0,
+      "homeScore": 0.0
     },
     {
       "pickKey": "2026020586|away|ml",
