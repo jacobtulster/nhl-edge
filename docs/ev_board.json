@@ -1,5 +1,5 @@
 {
-  "generated_at_et": "2026-12-24 11:56:13 EST",
+  "generated_at_et": "2026-12-24 16:45:50 EST",
   "date": "2026-12-24",
   "season": 2026,
   "model": "Model B (win prob \u2192 puck-line cover)",
@@ -9,8 +9,8 @@
   "primary_market": "spread",
   "training_games": 3288,
   "odds_quota": {
-    "requests_remaining": "334",
-    "requests_used": "166"
+    "requests_remaining": "330",
+    "requests_used": "170"
   },
   "game_count": 0,
   "games": [],
