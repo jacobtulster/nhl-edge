@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-26T14:46:52.847498+00:00",
+  "updatedAt": "2026-12-26T19:13:44.441159+00:00",
   "minEv": 0.0,
   "primaryMarket": "spread",
   "summary": {
-    "picks": 159,
+    "picks": 160,
     "graded": 148,
     "w": 98,
     "l": 50,
@@ -13,7 +13,7 @@
     "roi": 0.0496
   },
   "summary_ats": {
-    "picks": 159,
+    "picks": 160,
     "graded": 148,
     "w": 98,
     "l": 50,
@@ -5642,6 +5642,39 @@
     }
   ],
   "picks": [
+    {
+      "pickKey": "2026020601|home|spread",
+      "matchupId": "2026-12-26|TBL|at|FLA|home|spread",
+      "loggedAt": "2026-12-26T19:13:42.683736+00:00",
+      "sport": "NHL",
+      "league": "NHL",
+      "date": "2026-12-26",
+      "game_id": 2026020601,
+      "away": "TBL",
+      "home": "FLA",
+      "away_abbreviation": "TBL",
+      "home_abbreviation": "FLA",
+      "takeSide": "home",
+      "takeTeam": "FLA",
+      "side": "home",
+      "team": "FLA",
+      "market": "spread",
+      "point": 1.5,
+      "line": 1.5,
+      "decimal": 1.4,
+      "price": -250,
+      "lineSource": "odds-api",
+      "lineBook": "BetMGM",
+      "model_prob": 0.8716,
+      "ev": 0.2203,
+      "bucket": "pos_ev",
+      "result": null,
+      "profit": null,
+      "gradedAt": null,
+      "gradeSource": null,
+      "awayScore": null,
+      "homeScore": null
+    },
     {
       "pickKey": "2026020601|home|ml",
       "matchupId": "2026-12-26|TBL|at|FLA|home|ml",
