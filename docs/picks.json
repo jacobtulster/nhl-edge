@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-30T16:42:14.350058+00:00",
+  "updatedAt": "2026-12-30T22:35:30.301147+00:00",
   "minEv": 0.0,
   "primaryMarket": "spread",
   "summary": {
-    "picks": 190,
+    "picks": 191,
     "graded": 185,
     "w": 121,
     "l": 64,
@@ -13,7 +13,7 @@
     "roi": 0.0315
   },
   "summary_ats": {
-    "picks": 190,
+    "picks": 191,
     "graded": 185,
     "w": 121,
     "l": 64,
@@ -7007,6 +7007,39 @@
     }
   ],
   "picks": [
+    {
+      "pickKey": "2026020640|home|spread",
+      "matchupId": "2026-12-30|SEA|at|VAN|home|spread",
+      "loggedAt": "2026-12-30T22:35:28.873195+00:00",
+      "sport": "NHL",
+      "league": "NHL",
+      "date": "2026-12-30",
+      "game_id": 2026020640,
+      "away": "SEA",
+      "home": "VAN",
+      "away_abbreviation": "SEA",
+      "home_abbreviation": "VAN",
+      "takeSide": "home",
+      "takeTeam": "VAN",
+      "side": "home",
+      "team": "VAN",
+      "market": "spread",
+      "point": 1.5,
+      "line": 1.5,
+      "decimal": 1.42,
+      "price": -238,
+      "lineSource": "odds-api",
+      "lineBook": "Bovada",
+      "model_prob": 0.8215,
+      "ev": 0.1665,
+      "bucket": "pos_ev",
+      "result": null,
+      "profit": null,
+      "gradedAt": null,
+      "gradeSource": null,
+      "awayScore": null,
+      "homeScore": null
+    },
     {
       "pickKey": "2026020639|home|ml",
       "matchupId": "2026-12-30|EDM|at|BOS|home|ml",
