@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-29T19:25:17.237221+00:00",
+  "updatedAt": "2026-12-30T01:00:44.037017+00:00",
   "minEv": 0.0,
   "primaryMarket": "spread",
   "summary": {
-    "picks": 184,
+    "picks": 185,
     "graded": 173,
     "w": 116,
     "l": 57,
@@ -13,7 +13,7 @@
     "roi": 0.0607
   },
   "summary_ats": {
-    "picks": 184,
+    "picks": 185,
     "graded": 173,
     "w": 116,
     "l": 57,
@@ -6578,6 +6578,39 @@
     }
   ],
   "picks": [
+    {
+      "pickKey": "2026020636|home|spread",
+      "matchupId": "2026-12-29|TOR|at|ANA|home|spread",
+      "loggedAt": "2026-12-30T01:00:42.312012+00:00",
+      "sport": "NHL",
+      "league": "NHL",
+      "date": "2026-12-29",
+      "game_id": 2026020636,
+      "away": "TOR",
+      "home": "ANA",
+      "away_abbreviation": "TOR",
+      "home_abbreviation": "ANA",
+      "takeSide": "home",
+      "takeTeam": "ANA",
+      "side": "home",
+      "team": "ANA",
+      "market": "spread",
+      "point": 1.5,
+      "line": 1.5,
+      "decimal": 1.41,
+      "price": -244,
+      "lineSource": "odds-api",
+      "lineBook": "MyBookie.ag",
+      "model_prob": 0.9148,
+      "ev": 0.2898,
+      "bucket": "pos_ev",
+      "result": null,
+      "profit": null,
+      "gradedAt": null,
+      "gradeSource": null,
+      "awayScore": null,
+      "homeScore": null
+    },
     {
       "pickKey": "2026020636|home|ml",
       "matchupId": "2026-12-29|TOR|at|ANA|home|ml",
