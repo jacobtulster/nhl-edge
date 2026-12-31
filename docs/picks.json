@@ -1,36 +1,36 @@
 {
-  "updatedAt": "2026-12-31T03:15:40.031015+00:00",
+  "updatedAt": "2026-12-31T11:45:55.581514+00:00",
   "minEv": 0.0,
   "primaryMarket": "spread",
   "summary": {
     "picks": 191,
-    "graded": 187,
-    "w": 122,
-    "l": 65,
+    "graded": 191,
+    "w": 124,
+    "l": 67,
     "p": 0,
-    "win_pct": 0.6524,
-    "profit_u": 5.44,
-    "roi": 0.0291
+    "win_pct": 0.6492,
+    "profit_u": 4.45,
+    "roi": 0.0233
   },
   "summary_ats": {
     "picks": 191,
-    "graded": 187,
-    "w": 122,
-    "l": 65,
+    "graded": 191,
+    "w": 124,
+    "l": 67,
     "p": 0,
-    "win_pct": 0.6524,
-    "profit_u": 5.44,
-    "roi": 0.0291
+    "win_pct": 0.6492,
+    "profit_u": 4.45,
+    "roi": 0.0233
   },
   "summary_ml": {
     "picks": 171,
-    "graded": 168,
-    "w": 65,
-    "l": 103,
+    "graded": 171,
+    "w": 66,
+    "l": 105,
     "p": 0,
-    "win_pct": 0.3869,
-    "profit_u": -17.99,
-    "roi": -0.1071
+    "win_pct": 0.386,
+    "profit_u": -19.34,
+    "roi": -0.1131
   },
   "equity": [
     {
@@ -2462,6 +2462,58 @@
       "profit": 0.62,
       "cum": 5.44,
       "pos": 5.44,
+      "neg": 0
+    },
+    {
+      "n": 188,
+      "when": "2026-12-31T11:45:55.577622+00:00",
+      "matchup": "SEA @ VAN",
+      "side": "home",
+      "team": "VAN",
+      "market": "spread",
+      "result": "W",
+      "profit": 0.42,
+      "cum": 5.86,
+      "pos": 5.86,
+      "neg": 0
+    },
+    {
+      "n": 189,
+      "when": "2026-12-31T11:45:55.577734+00:00",
+      "matchup": "EDM @ BOS",
+      "side": "home",
+      "team": "BOS",
+      "market": "spread",
+      "result": "L",
+      "profit": -1.0,
+      "cum": 4.86,
+      "pos": 4.86,
+      "neg": 0
+    },
+    {
+      "n": 190,
+      "when": "2026-12-31T11:45:55.577796+00:00",
+      "matchup": "SEA @ VAN",
+      "side": "away",
+      "team": "SEA",
+      "market": "spread",
+      "result": "L",
+      "profit": -1.0,
+      "cum": 3.86,
+      "pos": 3.86,
+      "neg": 0
+    },
+    {
+      "n": 191,
+      "when": "2026-12-31T11:45:55.577860+00:00",
+      "matchup": "TOR @ LAK",
+      "side": "away",
+      "team": "TOR",
+      "market": "spread",
+      "result": "W",
+      "profit": 0.59,
+      "cum": 4.45,
+      "pos": 4.45,
       "neg": 0
     }
   ],
@@ -4896,6 +4948,58 @@
       "cum": 5.44,
       "pos": 5.44,
       "neg": 0
+    },
+    {
+      "n": 188,
+      "when": "2026-12-31T11:45:55.577622+00:00",
+      "matchup": "SEA @ VAN",
+      "side": "home",
+      "team": "VAN",
+      "market": "spread",
+      "result": "W",
+      "profit": 0.42,
+      "cum": 5.86,
+      "pos": 5.86,
+      "neg": 0
+    },
+    {
+      "n": 189,
+      "when": "2026-12-31T11:45:55.577734+00:00",
+      "matchup": "EDM @ BOS",
+      "side": "home",
+      "team": "BOS",
+      "market": "spread",
+      "result": "L",
+      "profit": -1.0,
+      "cum": 4.86,
+      "pos": 4.86,
+      "neg": 0
+    },
+    {
+      "n": 190,
+      "when": "2026-12-31T11:45:55.577796+00:00",
+      "matchup": "SEA @ VAN",
+      "side": "away",
+      "team": "SEA",
+      "market": "spread",
+      "result": "L",
+      "profit": -1.0,
+      "cum": 3.86,
+      "pos": 3.86,
+      "neg": 0
+    },
+    {
+      "n": 191,
+      "when": "2026-12-31T11:45:55.577860+00:00",
+      "matchup": "TOR @ LAK",
+      "side": "away",
+      "team": "TOR",
+      "market": "spread",
+      "result": "W",
+      "profit": 0.59,
+      "cum": 4.45,
+      "pos": 4.45,
+      "neg": 0
     }
   ],
   "equity_ml": [
@@ -7082,6 +7186,45 @@
       "cum": -17.99,
       "pos": 0,
       "neg": -17.99
+    },
+    {
+      "n": 169,
+      "when": "2026-12-31T11:45:55.577696+00:00",
+      "matchup": "EDM @ BOS",
+      "side": "home",
+      "team": "BOS",
+      "market": "ml",
+      "result": "L",
+      "profit": -1.0,
+      "cum": -18.99,
+      "pos": 0,
+      "neg": -18.99
+    },
+    {
+      "n": 170,
+      "when": "2026-12-31T11:45:55.577766+00:00",
+      "matchup": "SEA @ VAN",
+      "side": "away",
+      "team": "SEA",
+      "market": "ml",
+      "result": "L",
+      "profit": -1.0,
+      "cum": -19.99,
+      "pos": 0,
+      "neg": -19.99
+    },
+    {
+      "n": 171,
+      "when": "2026-12-31T11:45:55.577828+00:00",
+      "matchup": "TOR @ LAK",
+      "side": "home",
+      "team": "LAK",
+      "market": "ml",
+      "result": "W",
+      "profit": 0.65,
+      "cum": -19.34,
+      "pos": 0,
+      "neg": -19.34
     }
   ],
   "picks": [
@@ -7111,12 +7254,12 @@
       "model_prob": 0.8215,
       "ev": 0.1665,
       "bucket": "pos_ev",
-      "result": null,
-      "profit": null,
-      "gradedAt": null,
-      "gradeSource": null,
-      "awayScore": null,
-      "homeScore": null
+      "result": "W",
+      "profit": 0.42,
+      "gradedAt": "2026-12-31T11:45:55.577622+00:00",
+      "gradeSource": "balldontlie",
+      "awayScore": 1.0,
+      "homeScore": 3.0
     },
     {
       "pickKey": "2026020639|home|ml",
@@ -7144,12 +7287,12 @@
       "model_prob": 0.4583,
       "ev": 0.0082,
       "bucket": "pos_ev",
-      "result": null,
-      "profit": null,
-      "gradedAt": null,
-      "gradeSource": null,
-      "awayScore": null,
-      "homeScore": null
+      "result": "L",
+      "profit": -1.0,
+      "gradedAt": "2026-12-31T11:45:55.577696+00:00",
+      "gradeSource": "balldontlie",
+      "awayScore": 4.0,
+      "homeScore": 1.0
     },
     {
       "pickKey": "2026020639|home|spread",
@@ -7177,12 +7320,12 @@
       "model_prob": 0.8316,
       "ev": 0.2059,
       "bucket": "pos_ev",
-      "result": null,
-      "profit": null,
-      "gradedAt": null,
-      "gradeSource": null,
-      "awayScore": null,
-      "homeScore": null
+      "result": "L",
+      "profit": -1.0,
+      "gradedAt": "2026-12-31T11:45:55.577734+00:00",
+      "gradeSource": "balldontlie",
+      "awayScore": 4.0,
+      "homeScore": 1.0
     },
     {
       "pickKey": "2026020640|away|ml",
@@ -7210,12 +7353,12 @@
       "model_prob": 0.5593,
       "ev": 0.0682,
       "bucket": "pos_ev",
-      "result": null,
-      "profit": null,
-      "gradedAt": null,
-      "gradeSource": null,
-      "awayScore": null,
-      "homeScore": null
+      "result": "L",
+      "profit": -1.0,
+      "gradedAt": "2026-12-31T11:45:55.577766+00:00",
+      "gradeSource": "balldontlie",
+      "awayScore": 1.0,
+      "homeScore": 3.0
     },
     {
       "pickKey": "2026020640|away|spread",
@@ -7243,12 +7386,12 @@
       "model_prob": 0.8811,
       "ev": 0.2159,
       "bucket": "pos_ev",
-      "result": null,
-      "profit": null,
-      "gradedAt": null,
-      "gradeSource": null,
-      "awayScore": null,
-      "homeScore": null
+      "result": "L",
+      "profit": -1.0,
+      "gradedAt": "2026-12-31T11:45:55.577796+00:00",
+      "gradeSource": "balldontlie",
+      "awayScore": 1.0,
+      "homeScore": 3.0
     },
     {
       "pickKey": "2026020641|home|ml",
@@ -7276,12 +7419,12 @@
       "model_prob": 0.6332,
       "ev": 0.0448,
       "bucket": "pos_ev",
-      "result": null,
-      "profit": null,
-      "gradedAt": null,
-      "gradeSource": null,
-      "awayScore": null,
-      "homeScore": null
+      "result": "W",
+      "profit": 0.65,
+      "gradedAt": "2026-12-31T11:45:55.577828+00:00",
+      "gradeSource": "balldontlie",
+      "awayScore": 2.0,
+      "homeScore": 3.0
     },
     {
       "pickKey": "2026020641|away|spread",
@@ -7309,12 +7452,12 @@
       "model_prob": 0.7718,
       "ev": 0.2272,
       "bucket": "pos_ev",
-      "result": null,
-      "profit": null,
-      "gradedAt": null,
-      "gradeSource": null,
-      "awayScore": null,
-      "homeScore": null
+      "result": "W",
+      "profit": 0.59,
+      "gradedAt": "2026-12-31T11:45:55.577860+00:00",
+      "gradeSource": "balldontlie",
+      "awayScore": 2.0,
+      "homeScore": 3.0
     },
     {
       "pickKey": "2026020637|home|ml",
