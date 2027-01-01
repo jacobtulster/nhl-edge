@@ -1,36 +1,36 @@
 {
-  "updatedAt": "2026-12-31T19:15:30.188747+00:00",
+  "updatedAt": "2027-01-01T01:01:52.523672+00:00",
   "minEv": 0.0,
   "primaryMarket": "spread",
   "summary": {
     "picks": 195,
-    "graded": 191,
-    "w": 124,
+    "graded": 192,
+    "w": 125,
     "l": 67,
     "p": 0,
-    "win_pct": 0.6492,
-    "profit_u": 4.45,
-    "roi": 0.0233
+    "win_pct": 0.651,
+    "profit_u": 4.96,
+    "roi": 0.0258
   },
   "summary_ats": {
     "picks": 195,
-    "graded": 191,
-    "w": 124,
+    "graded": 192,
+    "w": 125,
     "l": 67,
     "p": 0,
-    "win_pct": 0.6492,
-    "profit_u": 4.45,
-    "roi": 0.0233
+    "win_pct": 0.651,
+    "profit_u": 4.96,
+    "roi": 0.0258
   },
   "summary_ml": {
     "picks": 175,
-    "graded": 171,
-    "w": 66,
+    "graded": 172,
+    "w": 67,
     "l": 105,
     "p": 0,
-    "win_pct": 0.386,
-    "profit_u": -19.34,
-    "roi": -0.1131
+    "win_pct": 0.3895,
+    "profit_u": -18.08,
+    "roi": -0.1051
   },
   "equity": [
     {
@@ -2514,6 +2514,19 @@
       "profit": 0.59,
       "cum": 4.45,
       "pos": 4.45,
+      "neg": 0
+    },
+    {
+      "n": 192,
+      "when": "2027-01-01T01:01:51.456786+00:00",
+      "matchup": "STL @ VGK",
+      "side": "away",
+      "team": "STL",
+      "market": "spread",
+      "result": "W",
+      "profit": 0.51,
+      "cum": 4.96,
+      "pos": 4.96,
       "neg": 0
     }
   ],
@@ -5000,6 +5013,19 @@
       "cum": 4.45,
       "pos": 4.45,
       "neg": 0
+    },
+    {
+      "n": 192,
+      "when": "2027-01-01T01:01:51.456786+00:00",
+      "matchup": "STL @ VGK",
+      "side": "away",
+      "team": "STL",
+      "market": "spread",
+      "result": "W",
+      "profit": 0.51,
+      "cum": 4.96,
+      "pos": 4.96,
+      "neg": 0
     }
   ],
   "equity_ml": [
@@ -7225,6 +7251,19 @@
       "cum": -19.34,
       "pos": 0,
       "neg": -19.34
+    },
+    {
+      "n": 172,
+      "when": "2027-01-01T01:01:51.456747+00:00",
+      "matchup": "STL @ VGK",
+      "side": "away",
+      "team": "STL",
+      "market": "ml",
+      "result": "W",
+      "profit": 1.26,
+      "cum": -18.08,
+      "pos": 0,
+      "neg": -18.08
     }
   ],
   "picks": [
@@ -7452,12 +7491,12 @@
       "model_prob": 0.5078,
       "ev": 0.1476,
       "bucket": "pos_ev",
-      "result": null,
-      "profit": null,
-      "gradedAt": null,
-      "gradeSource": null,
-      "awayScore": null,
-      "homeScore": null
+      "result": "W",
+      "profit": 1.26,
+      "gradedAt": "2027-01-01T01:01:51.456747+00:00",
+      "gradeSource": "balldontlie",
+      "awayScore": 4.0,
+      "homeScore": 2.0
     },
     {
       "pickKey": "2026020646|away|spread",
@@ -7485,12 +7524,12 @@
       "model_prob": 0.8577,
       "ev": 0.2951,
       "bucket": "pos_ev",
-      "result": null,
-      "profit": null,
-      "gradedAt": null,
-      "gradeSource": null,
-      "awayScore": null,
-      "homeScore": null
+      "result": "W",
+      "profit": 0.51,
+      "gradedAt": "2027-01-01T01:01:51.456786+00:00",
+      "gradeSource": "balldontlie",
+      "awayScore": 4.0,
+      "homeScore": 2.0
     },
     {
       "pickKey": "2026020640|home|spread",
